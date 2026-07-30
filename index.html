@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HomePage</title>
+<link href="style.css" type="text/css" rel="stylesheet">
+<script src="main.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+<body>
+
+
+
+<div id="MainPagebackground">
+<img src="images/PizzaLogo.png" alt="Website Logo" title="Febulous Website pizza logo" id="Logo">
+<!--Nav-->
+<nav class="nav-container">
+<ul>
+<li>
+<a href="#homeLink" id="home">Home</a>
+</li>
+<li>
+<a href="#miniGameLink" id="miniGame">Mini Game</a>
+</li>
+<li>
+<a href="#historyLink" id="history">History</a>
+</li>
+<li>
+<a href="#SurveyLink" id="survey">Survey</a>
+</li>
+</ul>
+</nav>
+
+<!--MainContents-->
+<section id="homeLink"> <!--HOME-->
+<div id="HomePage">
+<div id="LeftPanel">
+<h1>HOME PAGE</h1>
+<br>
+<h2>So what are pizzas exactly?</h2>
+<img src="images/WHATSTHISPIZZA.png" alt="What are pizzas" title="An image on what are pizzas exactly">
+<p>Pizza is an italian dish. A dish that is typically made up of a flat base of leavened wheat-based dough topped with tomato, cheese, and other ingredients, baked at a high temperature, traditionally in a wood-fired oven. </p>
+<h2>Fun facts</h2>
+<ul>
+<li>
+<p>The term "pizza" was first recorded in AD 997.</p>
+</li>
+<li>
+<p>In Italy, pizza served in a restaurant is presented unsliced, and is eaten with the use of a knife and fork.</p>
+</li>
+<li>
+<p>Pizzas didnt had no tomatos on it back then.</p>
+</li>
+<li>
+<p>Pizzas has over a thousand combinations. Making it the most customizable food.</p>
+</li>
+<li>
+<p>Hawaiian pizzas were not made in hawaii. Instead it was made in canada.</p>
+</li>
+</ul>
+
+
+
+</div>
+<div id="RightPanel">
+<h1>
+contributors
+</h1>
+<h2>_BLANK_</h2>
+<ul>
+<li>UI Designer</li>
+<li>Artist</li>
+<li>Web Developer</li>
+<li>Game Programmer</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="miniGameLink"> <!--MiniGame-->
+
+<div id="MiniGameScore">Score: 0/ Foul: 0</div>
+<div id="MiniGamePanel">
+
+<!--class="PizzaOrderClone"
+class="PizzaSelectedClone"
+-->
+<div id="OrderContainer">
+<div id="PizzaOrder">
+<img class="OrderImg" src="images/PizzaMiniGame/CheesePizza.png" alt="Cheese Pizza" title="Cheese pizza Order">
+</div>
+</div>
+
+<div id="Timer">
+<img src="images/MiniGameInterface/Timer.png" alt="Timer" title="Time before lost">
+<b id="TimerInt">0</b>
+</div>
+
+
+
+<div id="Tutorial"> <!--TUTORIALGUY-->
+<img id="TutorialNPC" src = "images/MiniGameInterface/TutorialNPC.png" alt="Tutorial" title="Tutorial Guy">
+<div id="TutorialDialouge">
+<p id="TutorialText">Hello</p>
+</div>
+</div>
+
+<img id="PlayBtn" src="images/MiniGameInterface/PlayButton.png" alt="Play" title="PlayerButton">
+<div id="Pizza">
+<img id="PizzaContent" class="PizzaIngredient" alt="Pizza" Title="PizzaContents" src="images/PizzaMiniGame/Dough.png">
+</div>
+</div>
+
+<div class="IngredientPanels">
+<img class="IngredientButtons" id="SubmitBtn" alt="Submit" Title="Submit Button" src="images/Button/Submit.png">
+<img class="IngredientButtons" id="TrashBtn" alt="Trash" Title="Trash Button" src="images/Button/Trash.png">
+</div>
+
+<div class="IngredientPanels">
+<img class="IngredientButtons" id="DoughBtn" alt="Dough" Title="Dough Button" src="images/Button/Dough.png">
+<img class="IngredientButtons" id="CheeseBtn" alt="Cheese" Title="Cheese Button" src="images/Button/Cheese.png">
+<img class="IngredientButtons" id="TomatoBtn" alt="Tomato" Title="Tomato Button" src="images/Button/Tomato.png">
+<img class="IngredientButtons" id="PepperoniBtn" alt="pepperoni" Title="pepperoni Button" src="images/Button/Pepperoni.png">
+<img class="IngredientButtons" id="HamBtn" alt="ham" Title="Ham Button" src="images/Button/Ham.png">
+</div>
+<div class="IngredientPanels">
+<img class="IngredientButtons" id="PineappleBtn" alt="Pineapple" Title="Pineapple Button" src="images/Button/Pineapple.png">
+<img class="IngredientButtons" id="BaconBtn" alt="Bacon" Title="Bacon Button" src="images/Button/Bacon.png">
+<img class="IngredientButtons" id="SausageBtn" alt="Sausage" Title="Sausage Button" src="images/Button/Sausage.png">
+<img class="IngredientButtons" id="MushroomBtn" alt="Mushroom" Title="Mushroom Button" src="images/Button/Mushroom.png">
+</div>
+<h2 id="Recipe_header">RECIPE</h2>
+<p>Order matters</p>
+<div class="Recipe_Menu"> <!--Cheese Pizza-->
+<img src="images/PizzaMiniGame/Cheese_Pizza.png" alt="CheesePizza" title="CheesePizzaRecipe">
+  = 
+<img alt="Dough" Title="Dough" src="images/Button/Dough.png">
+<img alt="Tomato" Title="Tomato" src="images/Button/Tomato.png">
+<img alt="Cheese" Title="Cheese" src="images/Button/Cheese.png">
+</div>
+<div class="Recipe_Menu"> <!--Pepperoni Pizza-->
+<img src="images/PizzaMiniGame/pepperoni_Pizza.png" alt="pepperoniPizza" title="pepperoniPizzaRecipe">
+  = 
+<img alt="Dough" Title="Dough" src="images/Button/Dough.png">
+<img alt="Tomato" Title="Tomato" src="images/Button/Tomato.png">
+<img alt="Cheese" Title="Cheese" src="images/Button/Cheese.png">
+<img alt="pepperoni" Title="pepperoni" src="images/Button/Pepperoni.png">
+</div>
+<div class="Recipe_Menu"> <!--Hawaiian Pizza-->
+<img src="images/PizzaMiniGame/Hawaiian_Pizza.png" alt="HawaiianPizza" title="HawaiianPizzaRecipe">
+  = 
+<img alt="Dough" Title="Dough" src="images/Button/Dough.png">
+<img alt="Tomato" Title="Tomato" src="images/Button/Tomato.png">
+<img alt="Cheese" Title="Cheese" src="images/Button/Cheese.png">
+<img alt="ham" Title="Ham" src="images/Button/Ham.png">
+<img alt="Pineapple" Title="Pineapple" src="images/Button/Pineapple.png">
+</div>
+<div class="Recipe_Menu"> <!--Mushroom Pizza-->
+<img src="images/PizzaMiniGame/Mushroom_Pizza.png" alt="MushroomPizza" title="MushroomPizzaRecipe">
+  = 
+<img alt="Dough" Title="Dough" src="images/Button/Dough.png">
+<img alt="Tomato" Title="Tomato" src="images/Button/Tomato.png">
+<img alt="Cheese" Title="Cheese" src="images/Button/Cheese.png">
+<img alt="Mushroom" Title="Mushroom" src="images/Button/Mushroom.png">
+</div>
+<div class="Recipe_Menu"> <!--MeatLover Pizza-->
+<img src="images/PizzaMiniGame/Meat_Lover_Pizza.png" alt="MeatLoverPizza" title="MeatLoverPizzaRecipe">
+  = 
+<img alt="Dough" Title="Dough" src="images/Button/Dough.png">
+<img alt="Tomato" Title="Tomato" src="images/Button/Tomato.png">
+<img alt="Cheese" Title="Cheese" src="images/Button/Cheese.png">
+<img alt="pepperoni" Title="pepperoni" src="images/Button/Pepperoni.png">
+<img alt="Sausage" Title="Sausage" src="images/Button/Sausage.png">
+<img alt="Bacon" Title="Bacon" src="images/Button/Bacon.png">
+</div>
+</section>
+<section id="historyLink"> <!--HISTORY-->
+<div id="HistoryPage">
+<h1>The history behind pizzas</h1>
+<div id="ComicPanel">
+<img src="images/ComicStrip/Back.png" alt="Back" title="Go back to previous page" class="DirectionalComic" id="ComicBack">
+<img src="images/ComicStrip/ComicStrip1.png" alt="Page1" title="The start of the history on pizza" id="ComicVisual">
+<img src="images/ComicStrip/Forward.png" alt="Next" title="Go to the next page" class="DirectionalComic" id="ComicForward">
+</div>
+<p id="CurrentComicPage">1/6</p>	
+<p id="Comic1">Once upon a time around 600bc. People were already making topped flatbreads.</p>
+</div>
+
+
+</section>
+<Section id="SurveyLink">
+<h2>Welcome to survey for PIZZA</h2>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+Telephone (OPTIONAL): <input type="tel"><br><br>
+How immersive were you when interacting with the website: <input type="range"><br><br>
+Favourite Section:
+<select>
+<option>Home</option>
+<option>Mini game</option>
+<option>Comic</option>
+</select><br><br>
+What parts of the website do you enjoy:<br><textarea rows="5">
+</textarea><br><br>
+What Areas do you think could be improved on:<br><textarea rows="5">
+</textarea>
+
+</Section>
+</div>
+</body>
+</html>
